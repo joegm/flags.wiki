@@ -1,5 +1,3 @@
-# Importing
-
 This guide will show you how to add a dependency on Arguments in your project.
 
 At the time of writing, Zig's package manager is quite minimal. If this guide appears outdated, please open an issue.
