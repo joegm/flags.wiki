@@ -4,7 +4,7 @@ At the time of writing, Zig's package manager is quite minimal. If this guide ap
 
 ### Add the Dependency
 
-first go to the [latest release](https://github.com/n0s4/Arguments/releases/latest) and copy **the link** to the source code archive (`.tar.gz` format) then run this command:
+First go to the [latest release](https://github.com/n0s4/Arguments/releases/latest) and copy **the link** to the source code archive (`.tar.gz` format) then run this command:
 
 ```
 $ zig fetch --save https://copied/link/vX.Y.Z.tar.gz
