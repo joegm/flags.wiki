@@ -4,7 +4,11 @@ At the time of writing, Zig's package manager is quite minimal. If this guide ap
 
 ### Add the Dependency
 
-First go to the [latest release](https://github.com/n0s4/Arguments/releases/latest) and copy **the link** to the source code archive (`.tar.gz` format) then run this command:
+First go to the [latest release](https://github.com/n0s4/Arguments/releases/latest) and copy **the link** to the source code archive (`.tar.gz` format).
+
+To import straight from the master branch, use "https://github.com/n0s4/flags/archive/refs/heads/main.tar.gz" instead
+
+Run this command in your project:
 
 ```
 $ zig fetch --save https://copied/link/vX.Y.Z.tar.gz
@@ -37,3 +41,4 @@ Verify this is working in your `main.zig` by importing the module however you li
 ```zig
 const parseArgs = @import("flags").parse;
 ```
+
