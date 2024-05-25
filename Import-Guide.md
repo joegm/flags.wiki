@@ -1,4 +1,4 @@
-This guide will show you how to add a dependency on Arguments in your project.
+This guide will show you how to add a dependency on flags in your project.
 
 At the time of writing, Zig's package manager is quite minimal. If this guide appears outdated, please open an issue.
 
@@ -22,12 +22,12 @@ pub fn build(b: *std.Build) void {
     // const optimize = b.standardOptimizeOption(.{});
     // const exe = b.addExecutable(...);
     
-    const arguments = b.dependency("arguments", .{
+    const flags = b.dependency("flags", .{
         .target = target,
         .optimize = optimize,
     });
 
-    exe.root_module.addImport("arguments", arguments.module("arguments"));
+    exe.root_module.addImport("flags", flags.module("flags"));
 
     // b.installArtifact(exe);
 }
@@ -35,5 +35,5 @@ pub fn build(b: *std.Build) void {
 
 Verify this is working in your `main.zig` by importing the module however you like:
 ```zig
-const parseArgs = @import("arguments").parse;
+const parseArgs = @import("flags").parse;
 ```
