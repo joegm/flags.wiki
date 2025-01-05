@@ -1,1 +1,1 @@
-Welcome to the Arguments wiki!
+Welcome to the flags wiki!
